@@ -4,6 +4,8 @@
 
 1) Create a new main version branch off master (i.e for new version 0.20 => `git checkout -b v0.20`)
 
+1) Update the [master manifest](https://github.com/electrode-io/electrode-native-manifest/blob/master/manifest.json) by adding entry for new platform version
+
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
 1) Run `node_modules/.bin/lerna publish --skip-git --exact`  
