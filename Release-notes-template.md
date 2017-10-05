@@ -43,7 +43,7 @@ Remarks regarding Release Notes :
 
 ## Thanks 
 
-A big thank you to all contributors to this version :clap:
+Kudos to all contributors to this version :clap:
 
 @...  
 @...
