@@ -8,11 +8,11 @@
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Run `node_modules/.bin/lerna publish --skip-git --exact`  
-When prompted to select a new version choose `Minor` and hit Enter. Confirm when prompted to proceed.
-
 1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L18) script  
 For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.0 => `const PLATFORM_VERSION = '0.20.0'`
+
+1) Run `node_modules/.bin/lerna publish --skip-git --exact`  
+When prompted to select a new version choose `Minor` and hit Enter. Confirm when prompted to proceed.
 
 1) Git add all changes and push them to remote version branch  
 i.e for version `0.20.0` => `git add .` / `git commit -m "v0.20.0"` / `git push upstream v0.20`
@@ -40,11 +40,11 @@ i.e for `0.20` => `git pull upstream 0.20`
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Run `node_modules/.bin/lerna publish --skip-git --exact`  
-When prompted to select a new version choose `Patch` and hit Enter. Confirm when prompted to proceed.
-
 1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L18) script  
 For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.1 => `const PLATFORM_VERSION = '0.20.1'`
+
+1) Run `node_modules/.bin/lerna publish --skip-git --exact`  
+When prompted to select a new version choose `Patch` and hit Enter. Confirm when prompted to proceed.
 
 1) Git add all changes and push them to remote version branch  
 i.e for version `0.20.1` => `git add .` / `git commit -m "v0.20.1"` / `git push upstream v0.20`
