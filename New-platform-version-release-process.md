@@ -12,7 +12,7 @@
 For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.0 => `const PLATFORM_VERSION = '0.20.0'`
 
 1) Run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
-When prompted to select a new version choose `Minor` and hit Enter. Confirm when prompted to proceed.
+When prompted to select a new version, manually enter the new version (for ex `0.20.0`) and hit Enter. Confirm when prompted to proceed.
 
 1) Git add all changes and push them to remote version branch  
 i.e for version `0.20.0` => `git add .` / `git commit -m "v0.20.0"` / `git push upstream v0.20`
