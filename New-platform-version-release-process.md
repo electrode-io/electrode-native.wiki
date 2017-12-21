@@ -8,7 +8,7 @@
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L18) script  
+1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L19) script  
 For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.0 => `const PLATFORM_VERSION = '0.20.0'`
 
 1) Run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
@@ -38,7 +38,7 @@ i.e for `0.20` => `git pull upstream 0.20`
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L18) script  
+1) Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L19) script  
 For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.1 => `const PLATFORM_VERSION = '0.20.1'`
 
 1) Run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
