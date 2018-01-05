@@ -54,4 +54,4 @@ i.e for version `0.20.1` => `git tag v0.20.1`
 i.e for version `0.20.1` => `git push upstream v0.20.1`
 
 1) Write release notes for new version tag in GitHub and publish the release notes
-Go through all PRs since previous released version
+
