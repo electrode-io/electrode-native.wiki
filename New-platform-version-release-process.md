@@ -48,7 +48,7 @@ Locate `const PLATFORM_VERSION =` statement, and replace with the proper new ver
 1) From repository root, run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
 When prompted to select a new version choose `Patch` and hit Enter. Confirm when prompted to proceed.
 
-1) Validate that publication properly worked by try to install the version you just published  
+1) Validate that publication properly worked by trying to install the version you just published through 
 `ern platform use latest`, and if installation succeeds, follow with `ern` to make sure that there is no exception when running this version.
 
 1) Git add all changes and push them directly to upstream minor version branch (no PR) 
