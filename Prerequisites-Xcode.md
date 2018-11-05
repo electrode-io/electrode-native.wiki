@@ -3,4 +3,6 @@
 - Install platform version `0.24.5`: `ern platform use 0.24.5`
 - Run `ern run-ios` in your miniapp directory.
 
-If the issue still exists, please open `ErnRunner.xcodeproj` in Xcode. Run & build using Xcode. And please send us the error log. Thank you. 
+If the issue still exists, please open `ErnRunner.xcodeproj` in Xcode. Run & build using Xcode. And please send us the error log.
+
+Note: You should install iOS simulators before running `ern run-ios`
