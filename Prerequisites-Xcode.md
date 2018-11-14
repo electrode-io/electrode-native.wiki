@@ -7,7 +7,9 @@
 
 If the issue still exists, please open `ErnRunner.xcodeproj` in Xcode. Run & build using Xcode. And please send us the error log.
 
-Note: You should install iOS simulators before running `ern run-ios`
+Notes:
+ - You should install iOS simulators before running `ern run-ios`
+ - Eagle network of Walmart seems to block download some of the libraries. Please switch to `walmartwifi` (public wifi) 
 
 
 # React Native mismatch error
