@@ -2,7 +2,6 @@
 
 - Please install Xcode 10/10.1
 - Remove rncache: `rm -rf ~/.rncache`
-- Install platform version `0.24.5`: `ern platform use 0.24.5`
 - Run `ern run-ios` from your miniapp directory.
 
 If the issue still exists, please open `ErnRunner.xcodeproj` in Xcode. Run & build using Xcode. And please send us the error log.
