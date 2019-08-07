@@ -1,6 +1,6 @@
 ## Releasing a new main version (0.x.0)
 
-1) Pull the latest from upstream/master
+1) Pull the latest from `upstream/master`
 
 1) Create a new main version branch off master (i.e for new version 0.20 => `git checkout -b v0.20`)
 
