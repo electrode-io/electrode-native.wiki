@@ -11,7 +11,7 @@ For `const PLATFORM_VERSION =` replace with the right new version (i.e if 0.20.0
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
+1) Run `node_modules/.bin/lerna publish --no-git-tag-version --no-push --force-publish --exact`  
 When prompted to select a new version, manually enter the new version (for ex `0.20.0`) and hit Enter. Confirm when prompted to proceed.
 
 1) Git add all changes and push them to remote version branch  
@@ -45,7 +45,7 @@ i.e for `0.20` => `git pull upstream 0.20`
 1) **!!!VERY IMPORTANT!!!** Update version in [postinstall.js](https://github.com/electrode-io/electrode-native/blob/master/ern-local-cli/scripts/postinstall.js#L19) script  
 Locate `const PLATFORM_VERSION =` statement, and replace with the proper new version (i.e if `0.20.1`, statement should be `const PLATFORM_VERSION = '0.20.1'`
 
-1) From repository root, run `node_modules/.bin/lerna publish --skip-git --force-publish --exact`  
+1) From repository root, run `node_modules/.bin/lerna publish --no-git-tag-version --no-push --force-publish --exact`  
 When prompted to select a new version choose `Patch` and hit Enter. Confirm when prompted to proceed.
 
 1) Validate that publication properly worked by trying to install the version you just published through 
