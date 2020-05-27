@@ -48,13 +48,13 @@ When prompted to select a new version choose `Patch` and hit Enter. Confirm when
 `ern platform use latest`, and if installation succeeds, follow with `ern` to make sure that there is no exception when running this version.
 
 1) Git add all changes and push them directly to upstream minor version branch (no PR) 
-i.e for version `0.20.1` => `git add .` / `git commit -m "v0.20.1" -n` / `git push upstream v0.20`
+i.e for version `0.20.1` => `git add .` / `git commit -m "v0.20.1" -n` / `git push upstream v0.20 --no-verify`
 
 1) Git tag with current version  
 i.e for version `0.20.1` => `git tag v0.20.1`
 
 1) Push tag to upstream
-i.e for version `0.20.1` => `git push upstream v0.20.1`
+i.e for version `0.20.1` => `git push upstream v0.20.1 --no-verify`
 
 1) Write release notes for new version tag in GitHub and publish the release notes
 
