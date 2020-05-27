@@ -36,6 +36,8 @@ i.e for `0.20` => `git pull upstream 0.20`
 *For each commit `git cherry-pick COMMIT-SHA`*  
 *If specific commit SHA is not found, it means that it is not in your local master branch. Make sure that you have the latest of master locally, beforehand*
 
+1) Run `yarn install`
+
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account  
 *Can run `npm whoami` to validate*
 
