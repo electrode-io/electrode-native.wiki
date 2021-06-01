@@ -17,7 +17,8 @@ i.e for version `0.20.0` => `git add .` / `git commit -m "v0.20.0"` / `git push 
 i.e for version `0.20.0` => `git tag v0.20.0`
 
 1) Push tag to upstream
-i.e for version `0.20.0` => `git push upstream v0.20.0 --no-verify`
+i.e for version `0.20.0` => `git push upstream v0.20.0 --no-verify`\
+**This will trigger the release to npm**
 
 1) Write release notes for new version tag in GitHub and publish the release notes
 Go through all PRs since previous released version
@@ -52,7 +53,8 @@ i.e for version `0.20.1` => `git add .` / `git commit -m "v0.20.1" -n` / `git pu
 i.e for version `0.20.1` => `git tag v0.20.1`
 
 1) Push tag to upstream
-i.e for version `0.20.1` => `git push upstream v0.20.1 --no-verify`
+i.e for version `0.20.1` => `git push upstream v0.20.1 --no-verify`\
+**This will trigger the release to npm**
 
 1) Write release notes for new version tag in GitHub and publish the release notes
 
