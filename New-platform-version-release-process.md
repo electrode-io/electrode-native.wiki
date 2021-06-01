@@ -2,14 +2,13 @@
 
 1) Pull the latest from `upstream/master`
 
-1) Create a new main version branch off master (i.e for new version 0.20 => `git checkout -b v0.20`)
+1) Create a new main version branch off master _(i.e for new version 0.20 => `git checkout -b v0.20`)_
 
 1) Update the [master manifest](https://github.com/electrode-io/electrode-native-manifest/blob/master/manifest.json) by adding entry for new platform version.
 
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account
 
-1) Run `node_modules/.bin/lerna publish --no-git-tag-version --no-push --force-publish --exact`  
-When prompted to select a new version, manually enter the new version (for ex `0.20.0`) and hit Enter. Confirm when prompted to proceed.
+1) Update version in `lerna.json` file kept at the root of the repository _(i.e if version to be released is 0.20.0, just set the version to this one)_.
 
 1) Git add all changes and push them to remote version branch  
 i.e for version `0.20.0` => `git add .` / `git commit -m "v0.20.0"` / `git push upstream v0.20 --no-verify`
@@ -41,8 +40,7 @@ i.e for `0.20` => `git pull upstream 0.20`
 1) Make sure you are logged in NPM public with the `electrode-native` NPM user account  
 *Can run `npm whoami` to validate*
 
-1) From repository root, run `node_modules/.bin/lerna publish --no-git-tag-version --no-push --force-publish --exact`  
-When prompted to select a new version choose `Patch` and hit Enter. Confirm when prompted to proceed.
+1) Update version in `lerna.json` file kept at the root of the repository _(i.e if version to be released is 0.20.0, just set the version to this one)_.
 
 1) Validate that publication properly worked by trying to install the version you just published through 
 `ern platform use latest`, and if installation succeeds, follow with `ern` to make sure that there is no exception when running this version.
